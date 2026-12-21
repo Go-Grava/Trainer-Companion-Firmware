@@ -1,7 +1,7 @@
 TCOTA1
 hardware=CROWPANEL_ADVANCE_5_ESP32S3_16MB
 channel=development
-version=0.3.116-tc.1
-length=1754464
-sha256=0d83a2691712536eedb0fcdb8116a270c9ef42b91e854dda4e51ce58bcf1cafa
-url=https://github.com/Go-Grava/Trainer-Companion-Firmware/releases/download/v0.3.116-tc.1/crowpanel_companion.bin
+version=0.3.126-tc.1
+length=1756912
+sha256=6167c3840bfc985e2484e44eda463cff71a90bc402b66fdde40a30877cd3de38
+url=https://github.com/Go-Grava/Trainer-Companion-Firmware/releases/download/v0.3.126-tc.1/crowpanel_companion.bin
